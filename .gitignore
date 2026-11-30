@@ -48,3 +48,5 @@ wordlist.dic
 
 coverage/
 build_*/
+docs/app/predickadvocator.js
+docs/app/predickadvocator.wasm

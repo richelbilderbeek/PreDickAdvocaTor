@@ -2,4 +2,5 @@ Bilderbeek's
 Codecov
 PreDickAdvocaTor
 Richèl
+WebAssembly
 championshop
